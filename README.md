@@ -65,7 +65,9 @@ public:
     std::vector<std::string> languages = {"C++", "C#", "Java", "Python"};
     std::vector<std::string> databases = {"SQL Server", "MySQL", "MS Access"};
     std::vector<std::string> tools = {"Git", "Visual Studio", "Excel", "Word"};
-    
+    std::vector<std::string> WebCraft = {"HTML5", "CSS", "JAVA SCRIPT", "TRPE SCRIPT"};
+
+
     void showMission() {
         std::cout << "Building robust backend systems and mastering logic!";
     }
